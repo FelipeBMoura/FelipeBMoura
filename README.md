@@ -21,6 +21,7 @@ I'm a full-stack developer passionate about building scalable applications.
 
 <a href="https://www.mysql.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="60" height="60"/></a>
 <a href="https://www.mongodb.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" width="60" height="60"/></a>
+<a href="https://www.mongodb.com/"><img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/oracle/oracle-original.svg" width="60" height="60"/></a>
 
 **Tools & Libraries:**
 
@@ -28,7 +29,6 @@ I'm a full-stack developer passionate about building scalable applications.
 <a href="https://github.com/FelipeBMoura"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" width="60" height="60"/></a>
 <a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg" width="60" height="60"/></a>
 <a href="https://numpy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="60" height="60"/></a>
-<a href="https://dash.plotly.com/"><img src="https://www.vectorlogo.zone/logos/plot_ly/plot_ly-official.svg" width="60" height="60"/></a>
 
 ## 📊 GitHub Stats
 
